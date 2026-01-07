@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yombalei - Petites Annonces Sénégal</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#1f2937',
+            secondary: '#f59e0b'
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-100 font-sans">
+  <header class="bg-primary text-white p-4">
+    <div class="container mx-auto flex justify-between items-center">
+      <h1 class="text-2xl font-bold">Yombalei</h1>
+      <nav>
+        <a href="#register" class="mr-4">S'inscrire</a>
+        <a href="#login">Se connecter</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container mx-auto p-4">
+    <section class="text-center py-8">
+      <h2 class="text-3xl font-bold mb-4">Achetez et vendez localement</h2>
+      <p class="text-lg mb-6">Plateforme de petites annonces au Sénégal</p>
+      <a href="#ads" class="bg-secondary text-white px-6 py-3 rounded-lg">Voir les annonces</a>
+    </section>
+
+    <section id="register" class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md mb-8">
+      <h3 class="text-xl font-bold mb-4">S'inscrire</h3>
+      <form id="registerForm">
+        <input type="tel" id="phone" placeholder="Numéro de téléphone" class="w-full p-2 border mb-2" required>
+        <input type="password" id="password" placeholder="Mot de passe" class="w-full p-2 border mb-2" required>
+        <button type="button" id="sendOtp" class="bg-blue-500 text-white px-4 py-2 rounded">Envoyer OTP</button>
+        <input type="text" id="otp" placeholder="OTP" class="w-full p-2 border mb-2" required>
+        <div id="securityQuestions">
+          <input type="text" placeholder="Question 1" class="w-full p-2 border mb-2" required>
+          <input type="text" placeholder="Réponse 1" class="w-full p-2 border mb-2" required>
+          <!-- Add more as needed -->
+        </div>
+        <button type="submit" class="bg-green-500 text-white px-4 py-2 rounded">S'inscrire</button>
+      </form>
+    </section>
+
+    <section id="login" class="max-w-md mx-auto bg-white p-6 rounded-lg shadow-md mb-8">
+      <h3 class="text-xl font-bold mb-4">Se connecter</h3>
+      <form id="loginForm">
+        <input type="tel" id="loginPhone" placeholder="Numéro de téléphone" class="w-full p-2 border mb-2" required>
+        <input type="password" id="loginPassword" placeholder="Mot de passe" class="w-full p-2 border mb-2" required>
+        <button type="submit" class="bg-blue-500 text-white px-4 py-2 rounded">Se connecter</button>
+      </form>
+    </section>
+
+    <section id="ads" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+      <!-- Ads will be loaded here -->
+    </section>
+  </main>
+
+  <footer class="bg-primary text-white p-4 mt-8">
+    <div class="container mx-auto text-center">
+      <p>&copy; 2024 Yombalei. Tous droits réservés.</p>
+    </div>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
